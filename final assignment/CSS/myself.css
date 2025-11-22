@@ -1,0 +1,50 @@
+ /* 整体样式 */
+ * {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    position: relative;
+}
+
+/* 盒子大小和定位样式 */
+.box {
+    width: 398px;
+    height: 480px;
+    border: 1px solid rgb(65, 63, 63);
+    margin-left: -200px;
+    position: absolute;
+    left: 50%;
+    top: 15%;
+}
+
+/* 透明度 */
+.opty {
+    opacity: 0.5;
+}
+
+.top {
+    width: 398px;
+    height: 154px;
+    border-bottom: 1px solid black;
+}
+
+.left,
+.right {
+    float: left;
+}
+
+p.font_big {
+    margin: 50px 0 0 20px;
+    font-size: 18px;
+}
+
+.bom {
+    width: 250px;
+    margin: 20px 0 0 100px;
+}
+
+p.font_sml {
+    text-indent: 2em;
+}

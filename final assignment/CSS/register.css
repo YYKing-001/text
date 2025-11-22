@@ -1,0 +1,60 @@
+/* 整体样式 */
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-size: 18px;
+    font-family: "宋体";
+}
+/* 盒子样式 */
+.box {
+    width: 660px;
+    height: 600px;
+    border: 1px solid #ccc;
+    padding: 20px;
+    margin: 50px auto 0;
+}
+/* 操作部分样式 */
+form {
+    margin-left: 100px;
+}
+td {
+    padding-bottom: 25px;
+}
+td.left {
+    width: 100px;
+    text-align: right;
+    padding-right: 8px;
+}
+td.col_red {
+    color: red;
+    position: absolute;
+    left: 220px;
+    top: 5px;
+}
+td .txt {
+    width: 264px;
+    height: 20px;
+    padding: 3px;
+    border: 1px solid #000;
+    font-size: 20px;
+}
+.txttwo {
+    width: 100px;
+    height: 28px;
+    border: 1px solid #000;
+    font-size: 25px;
+}
+.potion {
+    position: relative;
+}
+td .bg {
+    width: 250px;
+    height: 40px;
+    border: 1px solid green;
+    background: green;
+    position: absolute;
+    left: 120px;
+    top: 5px;
+}

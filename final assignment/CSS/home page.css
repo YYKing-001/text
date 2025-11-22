@@ -1,0 +1,248 @@
+/* 整体样式 */
+* {
+    margin: 0;
+    padding: 0;
+}
+/* 头部样式 */
+#header {
+    width: 100%;
+    height: 140px;
+}
+/* 通栏样式 */
+#header .shortcut {
+    width: 100%;
+    height: 30px;
+    font-size: 18px;
+    background-color: rgb(215, 223, 233);
+}
+#header .w {
+    width: 980px;
+    height: 30px;
+    margin: 0 auto;
+    line-height: 30px;
+}
+ul {
+    list-style: none;
+    overflow: hidden;
+}
+ul.flo_left {
+    float: left;
+}
+ul.flo_right {
+    float: right;
+}
+ul.flo_left li {
+    float: left;
+    margin-right: 20px;
+}
+ul.flo_right li {
+    float: right;
+    margin-left: 20px;
+}
+/* 搜索栏样式 */
+.headinfo {
+    width: 980px;
+    height: 80px;
+    margin: 0 auto;
+    background-color: rgb(141, 204, 233);
+}
+.headinfo .font {
+    font-family: "华文行楷";
+    line-height: 80px;
+    font-size: 30px;
+    color: springgreen;
+}
+.left {
+    width: 400px;
+    overflow: hidden;
+}
+.left,.right {
+    float: left;
+    display: block;
+}
+.left img,.left .font {
+    float: left;
+    margin-left: 30px;
+}
+.right {
+    width: 300px;
+    height: 40px;
+    margin-top: 20px;
+    margin-left: 200px;
+}
+.right .seah,button {
+    float: right;
+    border: none;
+}
+.right .seah {
+    height: 40px;
+    width: 250px;
+    padding-left: 10px;
+}
+button {
+    height: 40px;
+    width: 50px;
+}
+/* 菜单栏样式 */
+.headnav {
+    height: 30px;
+    width: 980px;
+    margin: 0 auto;
+}
+/* 主体部分大小样式 */
+#main {
+    width: 980px;
+    height: 904px;
+    margin: 0 auto;
+}
+/* 首页幻灯样式 */
+.sliderbox {
+    width: 980px;
+    height: 400px;
+    position: relative;
+}
+.sliderbox .last,.sliderbox .next {
+    width: 35px;
+    height: 35px;
+    background-color: rgb(102, 90, 90);
+    opacity: 0.5;
+    text-align: center;
+    line-height: 35px;
+}
+.sliderbox .last {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    margin-top: -17.5px;
+    border-radius: 0 50% 50% 0;
+}
+.sliderbox .next {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    margin-top: -17.5px;
+    border-radius: 50% 0 0 50%;
+}
+.sliderbox .botm span {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    margin-right: 8px;
+    border-radius: 50%;
+    background-color: rgb(117, 106, 106);
+    
+}
+.sliderbox .botm span.blue {
+    background: blue;
+}
+.sliderbox .botm {
+    position: absolute;
+    left: 50%;
+    bottom: 10px;
+    margin-left: -49px;
+}
+/* 文条样式 */
+#main .m_midl {
+    width: 978px;
+    height: 25px;
+    margin: 1px 0 1px 0;
+    border: 1px solid rgb(31, 122, 175);
+    overflow: hidden;
+}
+#main .m_midl span {
+    margin-left: 10px;
+    line-height: 25px;
+}
+.m_midl p {
+    margin-left: 35px;
+    font-size: 13px;
+    line-height: 25px;
+}
+.m_midl span,.m_midl p {
+    display: block;
+    float: left;
+}
+/* 三列布局样式 */
+#main .content {
+    height: 477px;
+    width: 980px;
+    overflow: hidden;
+}
+/* 左栏大小样式浮动 */
+.con_left {
+    width: 200px;
+    height: 475px;
+    border: 1px solid rgb(57, 117, 185);
+    float: left;
+}
+/* 中间栏大小浮动样式 */
+.con_middle {
+    width: 468px;
+    height: 475px;
+    margin-left: 20px;
+    border: 1px solid rgb(63, 156, 199);
+    float: left;
+}
+/* 右栏大小浮动样式 */
+.con_right {
+    width: 265px;
+    height: 475px;
+    border: 1px solid rgb(59, 146, 204);
+    float: right;
+}
+.con_left h3 {
+    text-align: center;
+    margin-top: 30px;
+}
+.con_left .find {
+    margin: 15px 0 0 35px;
+}
+.con_left .find li {
+    margin-top: 5px;
+}
+.con_middle .top,.con_middle .btm {
+    overflow: hidden;
+}
+.con_middle .top .lf01,.con_middle .btm .lf02  {
+    width: 150px;
+    height: 230px;
+    margin: 3px;
+    float: left;
+}
+.con_middle .center {
+    text-align: center;
+}
+.con_right h4 {
+    display: inline-block;
+    margin: 16px 0 10px 40px;
+}
+.con_right ul {
+    margin-left: 10px;
+}
+.con_right ul li {
+    margin-top: 5px;
+    font-size: 14px;
+}
+/* 页脚样式 */
+#footer {
+    width: 980px;
+    height: 220px;
+    margin: 0 auto;
+    background: rgb(41, 70, 165);
+    overflow: hidden;
+    color: white;
+}
+/* 页脚浮动样式 */
+#footer .fot_fl li {
+    float: left;
+    font-size: 13px;
+    margin: 20px 0 0 40px;
+}
+#footer img {
+    margin-left: 440px;
+}
+#footer p.fot_fon {
+    margin-bottom: 3px;
+    text-align: center;
+    font-size: 13px;
+}

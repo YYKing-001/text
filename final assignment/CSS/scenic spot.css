@@ -1,0 +1,96 @@
+  /* 整体样式 */
+  * {
+    margin: 0;
+    padding: 0;
+
+}
+
+/* 菜单栏样式 */
+.topnav {
+    width: 980px;
+    height: 30px;
+    border: 1px solid blue;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.topnav ul.flo_left li {
+    float: left;
+    padding: 0 15px;
+    line-height: 30px;
+    list-style-type: none;
+
+}
+
+.topnav ul .bg_cl {
+    color: white;
+    background-color: rgb(67, 134, 197);
+}
+
+/* 大盒子样式 */
+.normalbox {
+    width: 980px;
+    height: 980px;
+    margin: 0 auto;
+    background-color: rgb(229, 233, 236);
+    overflow: hidden;
+}
+
+/* 标题样式 */
+h2 {
+    font-weight: normal;
+    margin: 20px 0 0 41px;
+}
+
+/* 上下两盒子清除浮动样式 */
+.cardtop,
+.cardbom {
+    overflow: hidden;
+}
+
+/* 上下盒子大小浮动样式 */
+.cardtop .crd_box,
+.cardbom .crd_box {
+    float: left;
+    width: 270px;
+    height: 400px;
+    margin: 30px 0 0 41px;
+    border: 1px solid black;
+
+}
+
+p {
+    margin-left: 5px;
+}
+
+/* 小盒子字体大小样式 */
+.title {
+    font-size: 18px;
+}
+
+/* 字体大小颜色样式 */
+.blue,
+.fon_cl {
+    color: rgb(67, 134, 197);
+}
+
+.fon_cl {
+    font-size: 18px;
+    margin-left: 20px;
+}
+
+.fon_se {
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.font {
+    font-size: 14.5px;
+    border-top: 1px solid rgb(153, 148, 148);
+}
+
+/* 底部p标签样式 */
+.bom {
+    text-align: center;
+    margin-top: 20px;
+}
